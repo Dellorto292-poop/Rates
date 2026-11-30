@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "provider": "BOM",
+  "requestedDate": "2026-11-30",
+  "rateDate": "2026-11-29",
+  "fetchedAt": "2026-11-30T08:15:09.894Z",
+  "base": "USD",
+  "rates": {
+    "EUR": 0.9110365647417549,
+    "KZT": 458.0317258883249,
+    "MNT": 3609.29,
+    "RUB": 82.17873406193078,
+    "USD": 1
+  },
+  "rateDates": {
+    "EUR": "2026-11-29",
+    "KZT": "2026-11-29",
+    "MNT": "2026-11-29",
+    "RUB": "2026-11-29",
+    "USD": "2026-11-29"
+  },
+  "frequencies": {
+    "EUR": "daily",
+    "KZT": "daily",
+    "MNT": "daily",
+    "RUB": "daily",
+    "USD": "daily"
+  },
+  "coverageVersion": 1
+}

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "provider": "BOM",
-  "requestedDate": "2026-11-29",
+  "requestedDate": "2026-11-30",
   "rateDate": "2026-11-29",
-  "fetchedAt": "2026-11-29T20:34:31.739Z",
+  "fetchedAt": "2026-11-30T08:15:09.894Z",
   "base": "USD",
   "rates": {
     "EUR": 0.9110365647417549,
