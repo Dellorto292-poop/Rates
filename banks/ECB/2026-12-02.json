@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "provider": "ECB",
-  "requestedDate": "2026-06-01",
-  "rateDate": "2026-06-01",
-  "fetchedAt": "2026-09-08T13:46:42.212Z",
+  "requestedDate": "2026-12-02",
+  "rateDate": "2026-12-01",
+  "fetchedAt": "2026-12-02T02:21:21.667Z",
   "base": "USD",
   "rates": {
-    "EUR": 0.858663918942126,
+    "EUR": 0.9168423947923352,
     "USD": 1
   },
   "rateDates": {
-    "EUR": "2026-06-01",
-    "USD": "2026-06-01"
+    "EUR": "2026-12-01",
+    "USD": "2026-12-01"
   },
   "frequencies": {
     "EUR": "daily",
