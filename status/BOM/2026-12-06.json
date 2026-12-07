@@ -2,8 +2,7 @@
   "schemaVersion": 1,
   "provider": "BOM",
   "requestedDate": "2026-12-06",
-  "attemptedAt": "2026-12-06T20:33:21.225Z",
-  "ok": true,
-  "rateDate": "2026-12-06",
-  "fetchedAt": "2026-12-06T20:33:25.332Z"
+  "attemptedAt": "2026-12-07T08:04:24.106Z",
+  "ok": false,
+  "error": "collection-error"
 }
