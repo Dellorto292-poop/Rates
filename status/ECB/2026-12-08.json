@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "ECB",
   "requestedDate": "2026-12-08",
-  "attemptedAt": "2026-12-08T02:02:45.912Z",
+  "attemptedAt": "2026-12-08T18:21:43.102Z",
   "ok": true,
-  "rateDate": "2026-12-07",
-  "fetchedAt": "2026-12-08T02:02:52.447Z"
+  "rateDate": "2026-12-08",
+  "fetchedAt": "2026-12-08T18:21:45.745Z"
 }
