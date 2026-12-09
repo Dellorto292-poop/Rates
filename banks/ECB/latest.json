@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "provider": "ECB",
-  "requestedDate": "2026-12-08",
+  "requestedDate": "2026-12-09",
   "rateDate": "2026-12-08",
-  "fetchedAt": "2026-12-08T18:21:45.745Z",
+  "fetchedAt": "2026-12-09T03:50:42.340Z",
   "base": "USD",
   "rates": {
     "EUR": 0.9219988936013277,
