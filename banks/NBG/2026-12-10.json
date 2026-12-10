@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "provider": "NBG",
+  "requestedDate": "2026-12-10",
+  "rateDate": "2026-12-10",
+  "fetchedAt": "2026-12-10T14:30:09.506Z",
+  "base": "USD",
+  "rates": {
+    "AMD": 359.3580809062387,
+    "AZN": 1.7013473545842916,
+    "BYN": 3.0233590282644243,
+    "EUR": 0.9202929465301478,
+    "GEL": 2.5886,
+    "KGS": 87.458612068383,
+    "KZT": 468.77942774357115,
+    "RUB": 82.58677896886168,
+    "USD": 1,
+    "UZS": 12124.590163934427
+  },
+  "rateDates": {
+    "AMD": "2026-12-10",
+    "AZN": "2026-12-10",
+    "BYN": "2026-12-10",
+    "EUR": "2026-12-10",
+    "GEL": "2026-12-10",
+    "KGS": "2026-12-10",
+    "KZT": "2026-12-10",
+    "RUB": "2026-12-10",
+    "USD": "2026-12-10",
+    "UZS": "2026-12-10"
+  },
+  "frequencies": {
+    "AMD": "daily",
+    "AZN": "daily",
+    "BYN": "daily",
+    "EUR": "daily",
+    "GEL": "daily",
+    "KGS": "daily",
+    "KZT": "daily",
+    "RUB": "daily",
+    "USD": "daily",
+    "UZS": "daily"
+  },
+  "coverageVersion": 1
+}
