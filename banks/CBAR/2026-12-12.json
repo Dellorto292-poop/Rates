@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "provider": "CBAR",
+  "requestedDate": "2026-12-12",
+  "rateDate": "2026-12-11",
+  "fetchedAt": "2026-12-12T05:52:53.089Z",
+  "base": "USD",
+  "rates": {
+    "AZN": 1.7,
+    "BYN": 2.9971791255289135,
+    "EUR": 0.9282009282009283,
+    "GEL": 2.5839793281653742,
+    "KGS": 87.62886597938144,
+    "KZT": 468.190581107133,
+    "RUB": 82.38429852192876,
+    "USD": 1,
+    "UZS": 12142.857142857141
+  },
+  "rateDates": {
+    "AZN": "2026-12-11",
+    "BYN": "2026-12-11",
+    "EUR": "2026-12-11",
+    "GEL": "2026-12-11",
+    "KGS": "2026-12-11",
+    "KZT": "2026-12-11",
+    "RUB": "2026-12-11",
+    "USD": "2026-12-11",
+    "UZS": "2026-12-11"
+  },
+  "frequencies": {
+    "AZN": "daily",
+    "BYN": "daily",
+    "EUR": "daily",
+    "GEL": "daily",
+    "KGS": "daily",
+    "KZT": "daily",
+    "RUB": "daily",
+    "USD": "daily",
+    "UZS": "daily"
+  },
+  "coverageVersion": 1
+}
