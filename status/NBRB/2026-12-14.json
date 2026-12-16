@@ -2,8 +2,7 @@
   "schemaVersion": 1,
   "provider": "NBRB",
   "requestedDate": "2026-12-14",
-  "attemptedAt": "2026-12-16T05:54:38.364Z",
-  "ok": true,
-  "rateDate": "2026-12-14",
-  "fetchedAt": "2026-12-16T05:54:39.701Z"
+  "attemptedAt": "2026-12-16T17:21:35.913Z",
+  "ok": false,
+  "error": "collection-error"
 }
