@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "provider": "NBRB",
+  "requestedDate": "2026-12-17",
+  "attemptedAt": "2026-12-17T00:11:03.286Z",
+  "ok": false,
+  "error": "collection-error"
+}

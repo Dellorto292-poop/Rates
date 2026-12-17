@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "provider": "CBA",
-  "requestedDate": "2026-12-16",
+  "requestedDate": "2026-12-17",
   "rateDate": "2026-12-16",
-  "fetchedAt": "2026-12-16T17:15:53.691Z",
+  "fetchedAt": "2026-12-17T00:07:33.719Z",
   "base": "USD",
   "rates": {
     "AMD": 358.97,
