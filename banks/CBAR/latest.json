@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "provider": "CBAR",
-  "requestedDate": "2026-12-19",
+  "requestedDate": "2026-12-20",
   "rateDate": "2026-12-18",
-  "fetchedAt": "2026-12-19T21:18:19.478Z",
+  "fetchedAt": "2026-12-20T04:59:09.544Z",
   "base": "USD",
   "rates": {
     "AZN": 1.7,

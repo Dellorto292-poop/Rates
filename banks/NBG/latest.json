@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "provider": "NBG",
-  "requestedDate": "2026-12-19",
+  "requestedDate": "2026-12-20",
   "rateDate": "2026-12-19",
-  "fetchedAt": "2026-12-19T21:18:24.978Z",
+  "fetchedAt": "2026-12-20T04:59:14.523Z",
   "base": "USD",
   "rates": {
     "AMD": 358.0123810710873,
