@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "provider": "CBU",
-  "requestedDate": "2026-12-20",
+  "requestedDate": "2026-12-21",
   "rateDate": "2026-12-19",
-  "fetchedAt": "2026-12-20T21:37:40.365Z",
+  "fetchedAt": "2026-12-21T05:38:35.314Z",
   "base": "USD",
   "rates": {
     "AMD": 358.22258350576413,
