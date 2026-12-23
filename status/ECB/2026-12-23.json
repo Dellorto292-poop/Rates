@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "provider": "ECB",
+  "requestedDate": "2026-12-23",
+  "attemptedAt": "2026-12-23T06:04:33.253Z",
+  "ok": false,
+  "error": "collection-error"
+}
