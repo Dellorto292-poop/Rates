@@ -2,7 +2,8 @@
   "schemaVersion": 1,
   "provider": "ECB",
   "requestedDate": "2026-12-25",
-  "attemptedAt": "2026-12-25T13:46:29.761Z",
-  "ok": false,
-  "error": "collection-error"
+  "attemptedAt": "2026-12-25T22:54:27.490Z",
+  "ok": true,
+  "rateDate": "2026-12-24",
+  "fetchedAt": "2026-12-25T22:54:45.539Z"
 }
