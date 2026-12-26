@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "provider": "CBA",
+  "requestedDate": "2026-12-26",
+  "rateDate": "2026-12-25",
+  "fetchedAt": "2026-12-26T05:52:05.251Z",
+  "base": "USD",
+  "rates": {
+    "AMD": 357.13,
+    "BYN": 3.0069041003620445,
+    "EUR": 0.9359733724709088,
+    "GEL": 2.585088671733623,
+    "KGS": 87.45041383025612,
+    "KZT": 456.3611735841342,
+    "RUB": 82.18954248366012,
+    "USD": 1,
+    "UZS": 12090.936791143311
+  },
+  "rateDates": {
+    "AMD": "2026-12-25",
+    "BYN": "2026-12-25",
+    "EUR": "2026-12-25",
+    "GEL": "2026-12-25",
+    "KGS": "2026-12-25",
+    "KZT": "2026-12-25",
+    "RUB": "2026-12-25",
+    "USD": "2026-12-25",
+    "UZS": "2026-12-25"
+  },
+  "frequencies": {
+    "AMD": "daily",
+    "BYN": "daily",
+    "EUR": "daily",
+    "GEL": "daily",
+    "KGS": "daily",
+    "KZT": "daily",
+    "RUB": "daily",
+    "USD": "daily",
+    "UZS": "daily"
+  },
+  "coverageVersion": 1
+}
