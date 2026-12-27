@@ -2,8 +2,7 @@
   "schemaVersion": 1,
   "provider": "CBU",
   "requestedDate": "2026-12-27",
-  "attemptedAt": "2026-12-27T13:15:05.569Z",
-  "ok": true,
-  "rateDate": "2026-12-26",
-  "fetchedAt": "2026-12-27T13:15:07.230Z"
+  "attemptedAt": "2026-12-27T22:19:15.736Z",
+  "ok": false,
+  "error": "collection-error"
 }
