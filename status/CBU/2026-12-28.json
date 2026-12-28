@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "provider": "CBU",
+  "requestedDate": "2026-12-28",
+  "attemptedAt": "2026-12-28T06:25:27.562Z",
+  "ok": false,
+  "error": "collection-error"
+}

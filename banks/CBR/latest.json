@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "provider": "CBR",
-  "requestedDate": "2026-12-27",
+  "requestedDate": "2026-12-28",
   "rateDate": "2026-12-26",
-  "fetchedAt": "2026-12-27T22:18:49.646Z",
+  "fetchedAt": "2026-12-28T06:25:01.073Z",
   "base": "USD",
   "rates": {
     "AMD": 357.1307104330271,
