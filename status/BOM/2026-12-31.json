@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "BOM",
   "requestedDate": "2026-12-31",
-  "attemptedAt": "2026-12-31T06:19:31.355Z",
+  "attemptedAt": "2026-12-31T14:30:33.708Z",
   "ok": true,
-  "rateDate": "2026-12-30",
-  "fetchedAt": "2026-12-31T06:19:35.305Z"
+  "rateDate": "2026-12-31",
+  "fetchedAt": "2026-12-31T14:30:37.482Z"
 }
