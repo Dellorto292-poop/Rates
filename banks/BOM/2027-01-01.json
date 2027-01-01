@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "provider": "BOM",
+  "requestedDate": "2027-01-01",
+  "rateDate": "2027-01-01",
+  "fetchedAt": "2027-01-01T06:52:11.009Z",
+  "base": "USD",
+  "rates": {
+    "EUR": 0.9458055845667805,
+    "KZT": 456.7836477987421,
+    "MNT": 3631.43,
+    "RUB": 84.51082150337444,
+    "USD": 1
+  },
+  "rateDates": {
+    "EUR": "2027-01-01",
+    "KZT": "2027-01-01",
+    "MNT": "2027-01-01",
+    "RUB": "2027-01-01",
+    "USD": "2027-01-01"
+  },
+  "frequencies": {
+    "EUR": "daily",
+    "KZT": "daily",
+    "MNT": "daily",
+    "RUB": "daily",
+    "USD": "daily"
+  },
+  "coverageVersion": 1
+}

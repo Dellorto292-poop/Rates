@@ -1,9 +1,0 @@
-{
-  "schemaVersion": 1,
-  "provider": "NBRB",
-  "requestedDate": "2026-06-30",
-  "attemptedAt": "2026-09-09T11:00:13.608Z",
-  "ok": true,
-  "rateDate": "2026-06-30",
-  "fetchedAt": "2026-09-09T11:00:15.973Z"
-}
