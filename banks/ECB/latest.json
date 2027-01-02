@@ -3,7 +3,7 @@
   "provider": "ECB",
   "requestedDate": "2027-01-02",
   "rateDate": "2026-12-31",
-  "fetchedAt": "2027-01-02T06:05:39.715Z",
+  "fetchedAt": "2027-01-02T13:42:02.668Z",
   "base": "USD",
   "rates": {
     "EUR": 0.944733112895607,
